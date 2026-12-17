@@ -72,9 +72,10 @@ export const Header: React.FC<HeaderProps> = ({
             {/* Desktop Navigation */}
             <nav className="hidden lg:flex items-center space-x-1 xl:space-x-1.5" aria-label="메인 메뉴">
               {/* HOME */}
-              <button
+              <a
                 id="nav-home"
-                onClick={() => handleNavClick("home")}
+                href="/"
+                onClick={(e) => { e.preventDefault(); handleNavClick("home"); }}
                 className={`px-3 xl:px-4 py-2 text-[15px] xl:text-base font-semibold tracking-tight transition-colors rounded-sm cursor-pointer ${
                   currentPage === "home"
                     ? isLightMode
@@ -86,12 +87,13 @@ export const Header: React.FC<HeaderProps> = ({
                 }`}
               >
                 HOME
-              </button>
+              </a>
 
               {/* 브랜드 소개 */}
-              <button
+              <a
                 id="nav-brand"
-                onClick={() => handleNavClick("brand")}
+                href="/brand"
+                onClick={(e) => { e.preventDefault(); handleNavClick("brand"); }}
                 className={`px-3 xl:px-4 py-2 text-[15px] xl:text-base font-semibold tracking-tight transition-colors rounded-sm cursor-pointer ${
                   currentPage === "brand"
                     ? isLightMode
@@ -103,12 +105,13 @@ export const Header: React.FC<HeaderProps> = ({
                 }`}
               >
                 브랜드 소개
-              </button>
+              </a>
 
               {/* 청소[입주·이사·거주] 통합 단일 메뉴 */}
-              <button
+              <a
                 id="nav-cleaning"
-                onClick={() => handleNavClick("cleaning")}
+                href="/cleaning"
+                onClick={(e) => { e.preventDefault(); handleNavClick("cleaning"); }}
                 className={`px-3 xl:px-4 py-2 text-[15px] xl:text-base font-semibold tracking-tight transition-colors rounded-sm cursor-pointer ${
                   currentPage === "cleaning"
                     ? isLightMode
@@ -120,12 +123,13 @@ export const Header: React.FC<HeaderProps> = ({
                 }`}
               >
                 청소[입주·이사·거주]
-              </button>
+              </a>
 
               {/* 줄눈시공 */}
-              <button
+              <a
                 id="nav-grout"
-                onClick={() => handleNavClick("grout")}
+                href="/grout"
+                onClick={(e) => { e.preventDefault(); handleNavClick("grout"); }}
                 className={`px-3 xl:px-4 py-2 text-[15px] xl:text-base font-semibold tracking-tight transition-colors rounded-sm cursor-pointer ${
                   currentPage === "grout"
                     ? isLightMode
@@ -137,12 +141,13 @@ export const Header: React.FC<HeaderProps> = ({
                 }`}
               >
                 줄눈시공
-              </button>
+              </a>
 
               {/* 탄성코트 */}
-              <button
+              <a
                 id="nav-elastic-coat"
-                onClick={() => handleNavClick("elastic-coat")}
+                href="/elastic-coat"
+                onClick={(e) => { e.preventDefault(); handleNavClick("elastic-coat"); }}
                 className={`px-3 xl:px-4 py-2 text-[15px] xl:text-base font-semibold tracking-tight transition-colors rounded-sm cursor-pointer ${
                   currentPage === "elastic-coat"
                     ? isLightMode
@@ -154,12 +159,13 @@ export const Header: React.FC<HeaderProps> = ({
                 }`}
               >
                 탄성코트
-              </button>
+              </a>
 
               {/* 고객 후기 */}
-              <button
+              <a
                 id="nav-reviews"
-                onClick={() => handleNavClick("reviews")}
+                href="/reviews"
+                onClick={(e) => { e.preventDefault(); handleNavClick("reviews"); }}
                 className={`px-3 xl:px-4 py-2 text-[15px] xl:text-base font-semibold tracking-tight transition-colors rounded-sm cursor-pointer ${
                   currentPage === "reviews"
                     ? isLightMode
@@ -171,12 +177,13 @@ export const Header: React.FC<HeaderProps> = ({
                 }`}
               >
                 고객 후기
-              </button>
+              </a>
 
               {/* 자주 묻는 질문 */}
-              <button
+              <a
                 id="nav-faq"
-                onClick={() => handleNavClick("faq")}
+                href="/faq"
+                onClick={(e) => { e.preventDefault(); handleNavClick("faq"); }}
                 className={`px-3 xl:px-4 py-2 text-[15px] xl:text-base font-semibold tracking-tight transition-colors rounded-sm cursor-pointer ${
                   currentPage === "faq"
                     ? isLightMode
@@ -188,7 +195,7 @@ export const Header: React.FC<HeaderProps> = ({
                 }`}
               >
                 자주 묻는 질문
-              </button>
+              </a>
             </nav>
 
             {/* Header Right Actions */}
@@ -269,8 +276,9 @@ export const Header: React.FC<HeaderProps> = ({
 
               {/* Mobile Nav Links */}
               <nav className="mt-6 flex flex-col space-y-1">
-                <button
-                  onClick={() => handleNavClick("home")}
+                <a
+                  href="/"
+                  onClick={(e) => { e.preventDefault(); handleNavClick("home"); }}
                   className={`w-full text-left px-3 py-2.5 rounded-sm text-sm font-medium ${
                     currentPage === "home"
                       ? "bg-white text-[#1b589f] font-bold"
@@ -278,9 +286,10 @@ export const Header: React.FC<HeaderProps> = ({
                   }`}
                 >
                   HOME
-                </button>
-                <button
-                  onClick={() => handleNavClick("brand")}
+                </a>
+                <a
+                  href="/brand"
+                  onClick={(e) => { e.preventDefault(); handleNavClick("brand"); }}
                   className={`w-full text-left px-3 py-2.5 rounded-sm text-sm font-medium ${
                     currentPage === "brand"
                       ? "bg-white text-[#1b589f] font-bold"
@@ -288,11 +297,12 @@ export const Header: React.FC<HeaderProps> = ({
                   }`}
                 >
                   브랜드 소개
-                </button>
+                </a>
 
                 {/* 청소[입주·이사·거주] 단일 메뉴 */}
-                <button
-                  onClick={() => handleNavClick("cleaning")}
+                <a
+                  href="/cleaning"
+                  onClick={(e) => { e.preventDefault(); handleNavClick("cleaning"); }}
                   className={`w-full text-left px-3 py-2.5 rounded-sm text-sm font-medium ${
                     currentPage === "cleaning"
                       ? "bg-white text-[#1b589f] font-bold"
@@ -300,10 +310,11 @@ export const Header: React.FC<HeaderProps> = ({
                   }`}
                 >
                   청소[입주·이사·거주]
-                </button>
+                </a>
 
-                <button
-                  onClick={() => handleNavClick("grout")}
+                <a
+                  href="/grout"
+                  onClick={(e) => { e.preventDefault(); handleNavClick("grout"); }}
                   className={`w-full text-left px-3 py-2.5 rounded-sm text-sm font-medium ${
                     currentPage === "grout"
                       ? "bg-white text-[#1b589f] font-bold"
@@ -311,9 +322,10 @@ export const Header: React.FC<HeaderProps> = ({
                   }`}
                 >
                   줄눈시공
-                </button>
-                <button
-                  onClick={() => handleNavClick("elastic-coat")}
+                </a>
+                <a
+                  href="/elastic-coat"
+                  onClick={(e) => { e.preventDefault(); handleNavClick("elastic-coat"); }}
                   className={`w-full text-left px-3 py-2.5 rounded-sm text-sm font-medium ${
                     currentPage === "elastic-coat"
                       ? "bg-white text-[#1b589f] font-bold"
@@ -321,9 +333,10 @@ export const Header: React.FC<HeaderProps> = ({
                   }`}
                 >
                   탄성코트
-                </button>
-                <button
-                  onClick={() => handleNavClick("reviews")}
+                </a>
+                <a
+                  href="/reviews"
+                  onClick={(e) => { e.preventDefault(); handleNavClick("reviews"); }}
                   className={`w-full text-left px-3 py-2.5 rounded-sm text-sm font-medium ${
                     currentPage === "reviews"
                       ? "bg-white text-[#1b589f] font-bold"
@@ -331,9 +344,10 @@ export const Header: React.FC<HeaderProps> = ({
                   }`}
                 >
                   고객 후기
-                </button>
-                <button
-                  onClick={() => handleNavClick("faq")}
+                </a>
+                <a
+                  href="/faq"
+                  onClick={(e) => { e.preventDefault(); handleNavClick("faq"); }}
                   className={`w-full text-left px-3 py-2.5 rounded-sm text-sm font-medium ${
                     currentPage === "faq"
                       ? "bg-white text-[#1b589f] font-bold"
@@ -341,7 +355,7 @@ export const Header: React.FC<HeaderProps> = ({
                   }`}
                 >
                   자주 묻는 질문
-                </button>
+                </a>
               </nav>
             </div>
 

@@ -37,14 +37,13 @@ export const BrandIntroSection: React.FC<BrandIntroSectionProps> = ({
           {/* Left Column: Image Placeholder */}
           <div className="lg:col-span-6 order-2 lg:order-1">
             <div className="p-2 border border-sky-200/80 bg-white rounded-xs shadow-sm hover-image-zoom">
-              <ImagePlaceholder
-                label="브랜드 소개 이미지"
-                subLabel="brand-intro-overview.jpg (권장: 1200x800)"
-                className="brand-intro-image"
-                aspectRatio="aspect-16/10"
-                minHeight="min-h-[300px]"
-                dark={false}
-              />
+              <div className="w-full aspect-16/10 min-h-[300px] overflow-hidden rounded-sm border border-sky-200/80 bg-slate-100">
+                <img
+                  src="/homecl.webp"
+                  alt="홈밸런스 현장 입주 및 거주 청소 시공 이미지"
+                  className="w-full h-full object-cover"
+                />
+              </div>
             </div>
           </div>
 

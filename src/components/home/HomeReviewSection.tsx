@@ -41,14 +41,15 @@ export const HomeReviewSection: React.FC<HomeReviewSectionProps> = ({
           </h2>
 
           <div className="mt-4 sm:mt-0 sm:absolute sm:right-0 sm:top-1/2 sm:-translate-y-1/2 flex items-center justify-center">
-            <button
+            <a
               id="home-all-reviews-btn"
-              onClick={() => onNavigate("reviews")}
+              href="/reviews"
+              onClick={(e) => { e.preventDefault(); onNavigate("reviews"); }}
               className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-sm bg-[#1b589f] text-white hover:bg-[#15467e] text-xs font-semibold transition-colors cursor-pointer shadow-sm hover-btn-lift"
             >
               <span>고객 후기 전체보기</span>
               <ArrowRight className="w-3.5 h-3.5" />
-            </button>
+            </a>
           </div>
         </div>
       </div>

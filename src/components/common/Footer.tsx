@@ -33,28 +33,31 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate }) => {
                 {/* Quick Links moved under the logo */}
                 <ul className="flex flex-col items-start gap-y-2.5 text-sm text-blue-200">
                   <li>
-                    <button
-                      onClick={() => onNavigate("brand")}
+                    <a
+                      href="/brand"
+                      onClick={(e) => { e.preventDefault(); onNavigate("brand"); }}
                       className="hover:text-white transition-colors cursor-pointer"
                     >
                       브랜드 소개
-                    </button>
+                    </a>
                   </li>
                   <li>
-                    <button
-                      onClick={() => onNavigate("reviews")}
+                    <a
+                      href="/reviews"
+                      onClick={(e) => { e.preventDefault(); onNavigate("reviews"); }}
                       className="hover:text-white transition-colors cursor-pointer"
                     >
                       고객 후기
-                    </button>
+                    </a>
                   </li>
                   <li>
-                    <button
-                      onClick={() => onNavigate("faq")}
+                    <a
+                      href="/faq"
+                      onClick={(e) => { e.preventDefault(); onNavigate("faq"); }}
                       className="hover:text-white transition-colors cursor-pointer"
                     >
                       자주 묻는 질문
-                    </button>
+                    </a>
                   </li>
                   <li>
                     <button

@@ -81,8 +81,9 @@ export const OurServicesSection: React.FC<OurServicesSectionProps> = ({
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {services.map((srv, index) => {
             return (
-              <motion.article
+              <motion.a
                 key={srv.code}
+                href={`/${srv.pageTarget}`}
                 id={`service-card-${srv.code.toLowerCase()}`}
                 initial={{ 
                   opacity: 0, 
@@ -91,8 +92,8 @@ export const OurServicesSection: React.FC<OurServicesSectionProps> = ({
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: "-20px" }}
                 transition={{ duration: 0.6, delay: index * 0.15, ease: "linear" }}
-                onClick={() => onNavigate(srv.pageTarget)}
-                className="group border border-sky-200/70 rounded-none p-6 hover:border-sky-300 hover:shadow-lg transition-all duration-300 bg-[#f8fbfe] flex flex-col justify-between hover-card-lift cursor-pointer"
+                onClick={(e) => { e.preventDefault(); onNavigate(srv.pageTarget); }}
+                className="group border border-sky-200/70 rounded-none p-6 hover:border-sky-300 hover:shadow-lg transition-all duration-300 bg-[#f8fbfe] flex flex-col justify-between hover-card-lift cursor-pointer block"
               >
                 <div className="space-y-5">
 
@@ -115,7 +116,7 @@ export const OurServicesSection: React.FC<OurServicesSectionProps> = ({
                     </div>
                   </div>
                 </div>
-              </motion.article>
+              </motion.a>
             );
           })}
         </div>

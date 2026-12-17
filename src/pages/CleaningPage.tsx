@@ -2,7 +2,6 @@ import React, { useState, useEffect, useRef, useCallback } from "react";
 import { motion } from "framer-motion";
 import { ImagePlaceholder } from "../components/common/ImagePlaceholder";
 import { PhoneCtaButton } from "../components/common/PhoneCtaButton";
-import { VideoShowcaseSection } from "../components/home/VideoShowcaseSection";
 import { CleaningQuoteFormSection } from "../components/cleaning/CleaningQuoteFormSection";
 import { CLEANING_SERVICES } from "../data/services";
 import { INITIAL_REVIEWS } from "../data/reviews";
@@ -31,7 +30,7 @@ const SPACE_SCOPE_TABS: SpaceTabItem[] = [
   {
     id: "kitchen",
     name: "주방",
-    image: "/c-1.webp",
+    image: kitchenZoneImg,
     items: ["싱크대", "가스레인지", "레인지후드", "후드필터", "수납장 내부", "타일 벽면"],
     pinX: 23,
     pinY: 33,
@@ -39,7 +38,7 @@ const SPACE_SCOPE_TABS: SpaceTabItem[] = [
   {
     id: "entrance",
     name: "현관",
-    image: "/c-2.webp",
+    image: entranceZoneImg,
     items: ["신발장", "현관(내/외부)", "수납장", "중문", "거울", "펜트리"],
     pinX: 48,
     pinY: 18,
@@ -47,7 +46,7 @@ const SPACE_SCOPE_TABS: SpaceTabItem[] = [
   {
     id: "balcony",
     name: "베란다",
-    image: "/c-3.webp",
+    image: balconyZoneImg,
     items: ["유리창", "창틀", "바닥", "배수구", "샷시", "수납공간"],
     pinX: 52,
     pinY: 82,
@@ -55,7 +54,7 @@ const SPACE_SCOPE_TABS: SpaceTabItem[] = [
   {
     id: "bathroom",
     name: "화장실",
-    image: "/c-4.webp",
+    image: bathZoneImg,
     items: ["환풍기", "유리파티션", "세면대", "샤워부스", "욕조", "수납장", "배수구", "거울", "변기", "휴지걸이"],
     pinX: 38,
     pinY: 20,
@@ -63,7 +62,7 @@ const SPACE_SCOPE_TABS: SpaceTabItem[] = [
   {
     id: "bedroom",
     name: "방/침실",
-    image: "/c-5.webp",
+    image: bedZoneImg,
     items: ["붙박이장", "수납장", "아트월벽타일", "콘센트/스위치", "몰딩", "방문", "전등"],
     pinX: 74,
     pinY: 38,
@@ -71,7 +70,7 @@ const SPACE_SCOPE_TABS: SpaceTabItem[] = [
   {
     id: "living",
     name: "거실",
-    image: "/c-6.webp",
+    image: livingZoneImg,
     items: ["유리창", "창틀", "벽면", "천장", "몰딩", "바닥"],
     pinX: 43,
     pinY: 62,
@@ -475,9 +474,7 @@ export const CleaningPage: React.FC<CleaningPageProps> = ({
         </div>
       </section>
 
-      <FadeUpOnScroll delay={720}>
-        <VideoShowcaseSection title="고객이 전하는 홈밸런스의 가치" />
-      </FadeUpOnScroll>
+
 
       {/* 공간별 맞춤 청소 케어 구조 및 입체 플랜 */}
       <section className="py-20 bg-[#f0f6fc]">

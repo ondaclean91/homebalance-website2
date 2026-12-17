@@ -8,7 +8,6 @@ import { FloatingQuoteButton } from "./components/common/FloatingQuoteButton";
 import { HeroSection } from "./components/home/HeroSection";
 import { CustomBanner } from "./components/home/CustomBanner";
 import { OurServicesSection } from "./components/home/OurServicesSection";
-import { VideoShowcaseSection } from "./components/home/VideoShowcaseSection";
 import { StatsSection } from "./components/home/StatsSection";
 import { ProcessSection } from "./components/home/ProcessSection";
 import { HomeReviewSection } from "./components/home/HomeReviewSection";
@@ -33,7 +32,6 @@ export const PrerenderShell: React.FC = () => {
         <OurServicesSection onNavigate={dummyNavigate} />
         <BrandIntroSection onNavigate={dummyNavigate} />
         <WhySection />
-        <VideoShowcaseSection title="홈밸런스 대표의 서비스 기준" />
         <StatsSection />
         <ProcessSection />
         <HomeReviewSection onNavigate={dummyNavigate} onSelectReview={dummySelectReview} />

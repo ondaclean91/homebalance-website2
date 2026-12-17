@@ -179,14 +179,13 @@ export const WhySection: React.FC = () => {
               </div>
 
               <div className="hover-image-zoom">
-                <ImagePlaceholder
-                  label={pillars[activeTab].placeholderLabel}
-                  subLabel={`why-standard-0${activeTab + 1}.jpg (1200x800)`}
-                  className={pillars[activeTab].className}
-                  aspectRatio="aspect-16/10"
-                  minHeight="min-h-[220px]"
-                  dark={false}
+              <div className="w-full aspect-16/10 min-h-[220px] overflow-hidden rounded-sm border border-sky-200/80 bg-slate-100">
+                <img
+                  src="/p-1.webp"
+                  alt="홈밸런스 체계적인 현장 표준 시공 프로세스"
+                  className="w-full h-full object-cover"
                 />
+              </div>
               </div>
 
               <div className="space-y-2 pt-2">

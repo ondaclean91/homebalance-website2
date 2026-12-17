@@ -85,7 +85,7 @@ interface CounterProps {
 }
 
 const Counter: React.FC<CounterProps> = ({ target, suffix, isInView }) => {
-  const [count, setCount] = useState(0);
+  const [count, setCount] = useState(target);
 
   useEffect(() => {
     if (!isInView) return;

@@ -2,12 +2,13 @@ import React, { useState } from "react";
 import { Phone, Sparkles, X } from "lucide-react";
 import { PHONE_NUMBER, PHONE_TEL_LINK } from "../../config/siteConfig";
 import { CleaningQuoteFormSection } from "../cleaning/CleaningQuoteFormSection";
+import { PageId } from "../../types";
 
 interface CustomBannerProps {
-  onNavigate: (page: string, subId?: string) => void;
+  onNavigate?: (page: PageId, subId?: string) => void;
 }
 
-export const CustomBanner: React.FC<CustomBannerProps> = ({ onNavigate }) => {
+export const CustomBanner: React.FC<CustomBannerProps> = () => {
   const [showQuoteModal, setShowQuoteModal] = useState(false);
 
   return (
